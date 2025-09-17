@@ -1,0 +1,75 @@
+\addcontentsline{toc}{section}{Introduction}
+\section*{Introduction}
+La réalisation de ce projet nécessite quelques clarifications sur la notion de site web ainsi que
+la notion de design \gls{ui}/\gls{ux}. Dans ce chapitre il s'agira d'expliquer à travers quelques définitions et
+exemples la notion de site web, les normes d'accessibilité web (\gls{wcag}) et leurs importance. Dans ce même chapitre nous développerons
+la notion de design \gls{ui}/\gls{ux} avec à l'appui quelques exemples.
+
+\section{Clarifications conceptuelles}
+\subsection{Site web}
+Aujourd'hui internet est devenu un océan d'informations où se mélangent outils de savoir et/ou de divertissements et entreprises, ou personnes désireuses d'avoir une présence numérique, etc. Toutes ces choses se basent sur un principe majeur : \textbf{le site web}\\
+Sans trop tergiverser, nous nous permettons d'emprunter les mots trouvés sur le blog Neocamino : «\textit{ Un site web, c'est une collection de pages interconnectées accessibles via Internet. Vous y trouvez divers contenus comme des textes, images et vidéos. Il est hébergé sur un serveur web et peut être consulté à l'aide d'un navigateur web en utilisant une adresse \gls{url} (Uniform Resource Locator). \\
+Pour illustrer ça plus simplement, pensez à une vitrine numérique qui peut être consulté à tout moment. } » \cite{neocamino2024}
+
+Un site web peut remplir des fonctions variées : informatives, institutionnelles, commerciales, éducatives, culturelles ou encore récréatives. Par exemple, un site institutionnel comme celui de la mairie de Cotonou vise principalement à informer les citoyens, à publier des communiqués officiels et à faciliter l'accès à certains services publics (état civil, démarches administratives, informations municipales). À l'inverse, un site comme \textbf{Amazon} illustre l'usage commercial du web. Tandis que Wikipedia est un exemple emblématique de site collaboratif à vocation éducative. Le site web est donc une vitrine numérique, mais aussi un espace d'interaction entre une organisation et ses publics. Sa qualité dépend de plusieurs dimensions : la clarté de son architecture de l'information, la pertinence et la fiabilité de ses contenus, la fluidité de la navigation, et enfin la qualité du design graphique. Comme le souligne \textbf{Nielsen (2000)} \cite{nielsen2000}, pionnier de l'ergonomie web, « \textit{l'utilisabilité d'un site est un facteur déterminant pour son efficacité et sa fréquentation }». En résumé, un site web n'est pas seulement une collection de pages interconnectées ; il est un média stratégique au service d'objectifs précis, et sa conception doit intégrer les attentes et besoins des utilisateurs finaux.
+
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=0.8\textwidth]{images/siteamazon.png}
+    \caption{Page d'accueil du site web d'Amazon}
+    \label{fig:amazon}
+\end{figure}
+
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=0.8\textwidth]{images/wikipedia.png}
+    \caption{Page d'accueil du site web Wikipedia }
+    \label{fig:wikipedia}
+\end{figure}
+
+\subsection{Design UI/UX}
+Le design d'un site web ne se limite pas à son apparence visuelle. Il s'étend également à la manière dont l'utilisateur interagit avec la plateforme. On distingue ainsi deux dimensions complémentaires : \\
+\begin{itemize}
+    \item \textbf{L'interface utilisateur (\gls{ui})} : qui concerne l'ensemble des éléments graphiques (typographies, couleurs, boutons, icônes, mises en page) permettant à l'utilisateur d'interagir avec le site. Selon \textbf{Garrett (2011)} \cite{garrett2011}, l'\gls{ui} est ce que l'utilisateur « \textit{voit} » et «\textit{manipule} » directement lorsqu'il interagit avec un produit numérique. Par exemple, sur le site de la mairie, l'\gls{ui} inclut la barre de navigation, le logo, les formulaires de demande d'actes, ou encore la mise en page générale.
+    \item \textbf{L'expérience utilisateur (\gls{ux})} : qui désigne la qualité globale du vécu de l'utilisateur lors de sa navigation. L'\gls{ux} intègre la facilité d'utilisation, la clarté de l'information, la rapidité d'accès aux services, ainsi que la satisfaction ressentie par l'usager. Comme le souligne Don Norman, considéré comme l'un des pionniers de l'\gls{ux} design, \textit{« l'expérience utilisateur englobe tous les aspects de l'interaction de l'utilisateur final avec l'entreprise, ses services et ses produits » } \textbf{(Norman, 2013)} \cite{norman2013everyday}. L'\gls{ux} englobe donc la facilité à trouver une information, la rapidité d'accès aux services, le sentiment de confiance ou encore la satisfaction globale ressentie.
+\end{itemize}
+
+Pour illustrer cette distinction, prenons l'exemple d'un guichet de demande d'extrait de naissance en ligne :
+\begin{itemize}
+    \item L'\gls{ui} concerne la présentation visuelle du formulaire (clarté des champs, choix des couleurs, lisibilité des polices).
+    \item L'\gls{ux}, en revanche, correspond à la simplicité du parcours pour effectuer la demande (nombre d'étapes, rapidité de traitement, feedback donné à l'utilisateur).
+\end{itemize}
+
+ Ainsi, une interface peut être esthétiquement réussie (bonne \gls{ui}) mais offrir une mauvaise expérience si l'utilisateur rencontre des lenteurs, des erreurs ou des difficultés de navigation (mauvaise \gls{ux}).
+Aujourd'hui, la combinaison des deux dimensions est essentielle : comme le souligne \textbf{Krug (2014)} \cite{krug2014}, « \textit{un site réussi est à la fois beau, fonctionnel et intuitif} ».
+
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=0.8\textwidth]{images/flash.png}
+    \caption{Exemple de design d'un site web}
+    \label{fig:design_example}
+\end{figure}
+
+\subsection{Les normes d'accessibilité web (WCAG)}
+Un site web moderne ne peut se limiter à être utilisable uniquement par des utilisateurs valides et expérimentés. L'\gls{accessibilite} numérique est devenue un enjeu central, garantissant que tous, y compris les personnes en situation de handicap, puissent accéder aux contenus et services en ligne.
+
+Les \gls{wcag} (Web Content Accessibility Guidelines), élaborées par le \gls{w3c} (World Wide Web Consortium), constituent la référence internationale en la matière. La version la plus récente (\textbf{\gls{wcag} 2.1, 2018}) \cite{w3c2018wcag} repose sur quatre principes fondamentaux, connus sous l'acronyme \textbf{POUR} :
+\begin{itemize}
+    \item \textbf{Perceptible} : les informations doivent être présentées de manière à être perçées par tous les sens disponibles (par exemple, alternatives textuelles pour les images).
+    \item \textbf{Utilisable} : l'interface doit être simple à manipuler, y compris avec un clavier ou une technologie d'assistance.
+    \item \textbf{Compréhensible} : les contenus et la navigation doivent être clairs et cohérents.
+    \item \textbf{Robuste} : le site doit rester compatible avec les technologies actuelles et futures.
+\end{itemize}
+
+Par exemple :
+\begin{itemize}
+    \item Un citoyen malvoyant doit pouvoir utiliser un lecteur d'écran pour naviguer sur le site de la mairie.
+    \item Une personne âgée doit pouvoir augmenter la taille des caractères sans que la mise en page ne soit altérée.
+    \item Une personne avec une connexion limitée doit pouvoir accéder à une version légère du site.
+\end{itemize}
+
+Intégrer ces normes dès la conception est donc un impératif, car elles améliorent non seulement l'inclusion mais aussi l'efficacité générale du site.
+
+\addcontentsline{toc}{section}{Conclusion}
+\section*{Conclusion}
+Dans ce chapitre, nous avons sur la base des définitions exemples et pensées de quelques experts \cite{normannng2013, bernerslee1999} clarifié les notions de sites web, de design \gls{ui}/\gls{ux} et de normes d'\gls{accessibilite}. Nous pouvons ainsi retenir que ces 3 éléments sont indispensable à une bonne présence en ligne pour une organisation. Le chapitre suivant sera consacré alors à l'analyse de l'état actuel du site web de la Mairie de Cotonou.

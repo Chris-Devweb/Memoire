@@ -1,0 +1,86 @@
+\addcontentsline{toc}{section}{Introduction}
+\section*{Introduction}
+À cette étape de notre projet, il est primordial de procéder à l'étude de l'état actuel du site web de la Mairie de Cotonou. 
+En effet, comprendre l'existant constitue un préalable indispensable avant toute démarche de \gls{refonte}. 
+Ce chapitre présente d'abord quelques informations générales sur la mairie et son rôle, puis expose les principales rubriques et pages qui structurent actuellement son site web. 
+Enfin, une analyse critique de ces composantes permettra de dégager les forces, faiblesses, opportunités et menaces, justifiant ainsi la nécessité d'une \gls{refonte} centrée sur l'utilisateur \cite{garrett2011, nielsen2000}.
+
+\section{Présentation de la Mairie de Cotonou}
+
+La Mairie de Cotonou est l'institution municipale de la plus grande ville du Bénin, capitale économique et pôle stratégique du pays. 
+Elle joue un rôle central dans l'administration locale, la gestion des services municipaux, la délivrance d'actes administratifs et la coordination du développement urbain. À ce titre, la mairie dispose d'outils numériques, dont son site web officiel \texttt{https://cotonou.mairie.bj}, qui constitue aujourd'hui une vitrine institutionnelle et un canal essentiel de communication avec les citoyens, les entreprises et les partenaires internationaux. 
+
+Le site a pour vocation de diffuser des informations officielles (communiqués, décisions du conseil municipal), de présenter la ville, et surtout de faciliter l'accès aux services publics. 
+Cependant, son efficacité dépend directement de la qualité de son interface et de l'expérience proposée aux utilisateurs \cite{krug2014}, ce qui justifie l'analyse critique menée ci-après. 
+
+\section{Structure générale du site}
+Le site web actuel de la Mairie de Cotonou est structuré en plusieurs rubriques principales. 
+L'analyse menée a permis d'identifier les sections suivantes : 
+
+\subsection{Page d'accueil (Accueil)}
+La page d'accueil est l'entrée principale du site. 
+Elle présente les actualités municipales, des annonces d'événements (conseils municipaux, projets d'infrastructures) et des informations diverses. 
+Si cette page joue bien son rôle de vitrine institutionnelle, elle souffre néanmoins d'une densité informationnelle trop importante et d'un manque de hiérarchisation visuelle. 
+Les services prioritaires (par exemple les demandes d'actes de naissance ou les démarches foncières) n'y sont pas mis en avant de façon suffisamment claire, ce qui peut décourager certains usagers \cite{norman2013everyday}.
+
+\subsection{Rubrique \og Services \fg}
+Cette rubrique regroupe les services offerts aux citoyens, notamment l'état civil, les affaires foncières et domaniales, ainsi que d'autres démarches administratives. 
+Il est possible d'accéder à des informations descriptives et à certains documents téléchargeables. 
+Toutefois, l'expérience reste limitée : les pages présentent rarement un parcours détaillé pas-à-pas, et l'absence de formulaires interactifs rend la navigation moins fluide pour l'usager qui souhaite réellement effectuer une démarche en ligne. 
+Dans un contexte où de nombreux citoyens sont habitués à des plateformes plus modernes (banques en ligne, plateformes de e-commerce), ce manque de fluidité crée un décalage \cite{normannng2013}.
+
+\subsection{Rubrique \og Contact \fg}
+La rubrique \og Contact \fg{} permet d'écrire au maire ou de joindre la mairie par courrier électronique. 
+Un formulaire de contact est disponible, accompagné d'adresses électroniques officielles. 
+Cependant, des éléments tels que les numéros de téléphone affichent parfois des données génériques ou incomplètes, ce qui peut décrédibiliser l'outil et limiter la confiance des usagers. 
+De plus, l'absence d'un support multicanal (chat en ligne, FAQ interactive) réduit l'\gls{accessibilite} de cette rubrique \cite{w3c2018wcag}.
+
+\subsection{Rubrique \og Découvrir la ville \fg}
+Cette rubrique est consacrée à la présentation de la ville de Cotonou, de son histoire, de son rôle économique et de son importance culturelle. 
+Elle contribue à valoriser l'image de la capitale économique, en direction des citoyens mais aussi des visiteurs étrangers et investisseurs. 
+Néanmoins, le contenu demeure essentiellement textuel, et pourrait être enrichi par des supports multimédias (photos interactives, vidéos de présentation, cartes dynamiques) afin d'attirer davantage l'attention et de susciter un engagement plus fort \cite{garrett2011}.
+
+\subsection{Documents et ressources téléchargeables}
+Le site met également à disposition certains documents administratifs et réglementaires au format \gls{pdf}, comme par exemple la \og Charte informatique \fg{}. 
+Cet effort de transparence est notable, mais ces documents ne sont pas toujours optimisés pour l'\gls{accessibilite} : certains ne contiennent pas de texte exploitable par des lecteurs d'écran, ce qui peut poser problème aux personnes en situation de handicap visuel. 
+De plus, leur classification est parfois sommaire, ce qui rend la recherche d'un document précis laborieuse \cite{w3c2018wcag}.
+
+\section{Analyse SWOT du site}
+Afin de mieux cerner l'état actuel du site, nous avons procédé à une analyse \gls{swot} (forces, faiblesses, opportunités et menaces). 
+
+\begin{center}
+\renewcommand{\arraystretch}{1.2}
+\begin{tabular}{|c|p{6cm}|}
+\hline
+\textbf{Forces (S)} & 
+- Contenu institutionnel riche et mis à jour.\\
+& - Rubriques logiques (Services, Contact, Découvrir, Documents).\\
+& - Documents téléchargeables disponibles.\\
+\hline
+\textbf{Faiblesses (W)} &
+- Navigation peu intuitive, parcours utilisateurs flous \cite{krug2014}.\\
+& - Page d'accueil surchargée, services prioritaires peu visibles \cite{nielsen2000}.\\
+& - Coordonnées incomplètes ou mal présentées.\\
+& - \gls{accessibilite} non conforme aux normes \gls{wcag} \cite{w3c2018wcag}.\\
+\hline
+\textbf{Opportunités (O)} &
+- Moderniser le site via une \gls{refonte} \gls{ui}/\gls{ux} centrée utilisateur \cite{garrett2011}.\\
+& - Améliorer l'\gls{accessibilite} et l'inclusion \cite{w3c2018wcag}.\\
+& - Ajouter des formulaires en ligne et chatbots.\\
+& - Valoriser l'image de la ville avec du multimédia.\\
+\hline
+\textbf{Menaces (T)} &
+- Perception d'obsolescence, perte de confiance \cite{normannng2013}.\\
+& - Concurrence des réseaux sociaux pour l'accès à l'info.\\
+& - Risques juridiques liés au non-respect des standards \cite{w3c2018wcag}.\\
+\hline
+\end{tabular}
+\end{center}
+
+
+\section*{Conclusion}
+Dans ce chapitre, nous avons présenté la Mairie de Cotonou ainsi que les différentes pages principales sur lesquelles repose son site web. 
+L'analyse critique de ces rubriques a mis en évidence plusieurs forces (richesse du contenu, logique de structuration, effort de transparence), mais aussi des faiblesses notables (navigation, \gls{accessibilite}, hiérarchisation, multimédia). 
+Grâce à l'analyse \gls{swot}, nous avons également identifié des opportunités importantes (modernisation, inclusion, valorisation) et des menaces réelles (obsolescence, concurrence des réseaux sociaux, exclusion numérique). 
+Ces constats justifient pleinement la nécessité d'une \gls{refonte} \gls{ui} et d'une optimisation \gls{ux} \cite{norman2013everyday, krug2014} afin de moderniser le site, de renforcer son efficacité et de mieux répondre aux attentes des citoyens. 
+Le chapitre suivant sera consacré aux choix techniques et à la démarche créative adoptée pour la réalisation du projet.

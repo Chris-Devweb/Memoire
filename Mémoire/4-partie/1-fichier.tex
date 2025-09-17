@@ -1,0 +1,98 @@
+\addcontentsline{toc}{section}{Introduction}
+\section*{Introduction}
+
+À l'issue de notre démarche de \gls{refonte} \gls{ui}/\gls{ux} du site web de la Mairie de Cotonou, il convient d'évaluer les résultats obtenus et de mesurer l'atteinte des objectifs fixés. 
+Ce chapitre présente une analyse structurée des transformations réalisées et confronte les solutions proposées aux problématiques identifiées lors de l'analyse de l'existant.
+Dans un premier temps, nous exposons les améliorations apportées en matière d'interface et d'expérience utilisateur. 
+Ensuite, nous discutons des limites observées et des défis à relever, puis nous proposons des perspectives concrètes pour la mise en œuvre et l'évolution du projet.
+Les références méthodologiques mobilisées incluent notamment Garrett \cite{garrett2011} et Norman \cite{norman2013everyday}.
+
+\section{Résultats de la refonte UI et de l'optimisation UX}
+
+\subsection{Transformation de l'interface utilisateur}
+
+\subsubsection{Design system et cohérence visuelle}
+La \gls{refonte} a introduit un design system cohérent et documenté, visant à assurer l'uniformité graphique et fonctionnelle des pages. Les principaux changements sont les suivants :
+\begin{itemize}
+  \item \textbf{Palette de couleurs rationalisée :} adoption d'une palette institutionnelle (tonalités de bleu) avec couleurs d'accent clairement définies pour les actions, les alertes et les validations. Les choix prennent en compte les exigences de contraste recommandées par les \gls{wcag}.
+  \item \textbf{Échelle typographique organisée :} une hiérarchie typographique claire (titres, sous-titres, paragraphes, légendes) facilite la lecture et le repérage visuel.
+  \item \textbf{Iconographie et composants :} implémentation d'un jeu d'icônes cohérent et de composants réutilisables (boutons, cartes, formulaires) permettant d'uniformiser l'interface et d'accélérer la maintenance.
+\end{itemize}
+
+\subsubsection{Restructuration de l'architecture informationnelle}
+La structure d'information a été repensée pour réduire la charge cognitive des utilisateurs :
+\begin{itemize}
+  \item \textbf{Menu principal clarifié} : catégories reorganisées pour coller aux attentes des usagers (Actualités, Découvrir Cotonou, Municipalité, Services, Documents, Contact).
+  \item \textbf{Accès aux services priorisés} : les services les plus sollicités sont désormais identifiables et accessibles en quelques clics via des raccourcis et des tuiles dédiées.
+  \item \textbf{Progressive disclosure} : les informations secondaires sont masquées derrière des étapes successives afin d'alléger l'écran d'accueil et de limiter le « bruit » d'information.
+\end{itemize}
+
+\subsection{Améliorations de l'expérience utilisateur}
+
+\subsubsection{Optimisation des parcours prioritaires}
+L'analyse et la refonte des parcours ont ciblé les actions les plus fréquentes (demande d'acte, contact, accès aux documents) :
+\begin{itemize}
+  \item \textbf{Formulaire de contact repensé} : informations de contact complètes, segmentation des canaux (bureau, téléphone, courriel, horaires) et messages de confirmation clairs.
+  \item \textbf{Recherche et accès aux documents} : réorganisation des ressources téléchargeables avec filtres par catégorie et date, facilitant la localisation des documents administratifs.
+  \item \textbf{Feedback utilisateur} : intégration d'états et messages (succès/erreur/progrès) pour orienter l'usager lors de ses interactions.
+\end{itemize}
+
+\subsubsection{Accessibilité et responsive}
+Des améliorations techniques et ergonomiques ont été mises en place pour renforcer l'inclusion :
+\begin{itemize}
+  \item \textbf{Conformité aux \gls{wcag} (niveau AA)} : contraste, navigation au clavier et attributs alternatifs pour les images.
+  \item \textbf{Responsive design} : adaptation des maquettes pour mobile, tablette et desktop, avec une priorité pour les usages mobiles (pratique répandue dans la région).
+\end{itemize}
+
+\subsection{Dématérialisation et services municipaux}
+
+\subsubsection{Organisation des services}
+La section \og Services \fg{} passe d'une simple description à une fiche procédurale pour chaque service : prérequis, étapes, délais et contacts. Cette structure vise à transformer le site en un outil d'accompagnement des démarches.
+
+\subsubsection{Préparation aux fonctionnalités futures}
+L'architecture modulaire facilite l'intégration ultérieure de fonctionnalités comme le suivi de dossier, les téléprocédures ou le paiement en ligne, sans remettre en cause la cohérence de l'interface.
+
+\section{Discussions et Perspectives}
+
+\subsection{Bilan et points atteints}
+Les travaux accomplis répondent aux objectifs définis au départ :
+\begin{itemize}
+  \item Modernisation visuelle cohérente avec l'identité municipale.
+  \item Meilleure organisation de l'information et parcours utilisateurs simplifiés.
+  \item Avancées notables en matière d'accessibilité technique et d'adaptabilité mobile.
+\end{itemize}
+Ces résultats constituent une base tangible pour améliorer l'accessibilité et l'efficacité des services numériques municipaux.
+
+\subsection{Limites et défis identifiés}
+Plusieurs éléments nécessitent un suivi ou des compléments :
+\begin{itemize}
+  \item \textbf{Validation utilisateur} : la conformité \og sur papier \fg{} aux normes d'accessibilité doit être complétée par des tests utilisateurs impliquant des personnes en situation de handicap.
+  \item \textbf{Contrainte d'équipement et d'accès} : l'impact réel dépendra du taux d'accès à internet et du niveau de littératie numérique des usagers locaux.
+  \item \textbf{Performance technique et hébergement} : la qualité d'expérience est sensible à la performance serveur et à la bande passante ; il faudra prévoir des solutions d'hébergement adaptées.
+  \item \textbf{Gouvernance et maintenance} : la durabilité repose sur des ressources humaines et un plan éditorial pour maintenir contenu et fonctionnalités à jour.
+\end{itemize}
+
+\subsection{Recommandations pratiques pour l'implémentation}
+Pour sécuriser la mise en production et maximiser l'impact :
+\begin{itemize}
+  \item Prévoir une migration progressive (phase pilote + bascule complète) avec période de cohabitation des deux sites.
+  \item Mettre en place un plan de formation pour les agents en charge des contenus.
+  \item Installer des indicateurs de suivi (temps de chargement, taux de complétion des formulaires, satisfaction usager) et organiser des tests utilisateurs réguliers.
+  \item Choisir une architecture d'hébergement optimisée (CDN, hébergement local / régional) pour réduire la latence.
+\end{itemize}
+
+\subsection{Perspectives d'évolution}
+À moyen terme, plusieurs évolutions sont envisageables et compatibles avec l'architecture proposée :
+\begin{itemize}
+  \item Déploiement progressif de téléprocédures pour les démarches les plus demandées.
+  \item Intégration d'un assistant conversationnel multilingue pour l'aide de premier niveau.
+  \item Développement d'outils participatifs (consultations, questionnaires) et d'un portail open data pour renforcer transparence et innovation.
+  \item Mise en place d'un dispositif d'évaluation continue (analytics, tests périodiques) pour améliorer l'offre en continu.
+\end{itemize}
+
+\addcontentsline{toc}{section}{Conclusion}
+\section*{Conclusion}
+
+La \gls{refonte} \gls{ui}/\gls{ux} du site web de la Mairie de Cotonou a permis de transformer la plateforme en un outil plus lisible, accessible et orienté services. 
+Les modifications réalisées (design system, réorganisation de l'information, améliorations d'accessibilité et d'adaptabilité mobile) constituent une base solide pour des développements futurs. 
+Cependant, la réussite opérationnelle dépendra de la mise en place d'une gouvernance pérenne, d'une stratégie d'hébergement adaptée et d'une démarche continue de validation avec les usagers.
